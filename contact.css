@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+.get-in{
+    background-color: white;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    margin-left: 70px;
+    margin-right: 70px;
+    height: 200px;
+    padding-top: 50px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+.get-in h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.get-in p{
+    /* font-size: 20px; */
+    /* color: gray; */
+}   
+.get-in a{
+    text-decoration: none;
+    color: white;
+    background-color: #007bff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+.get-in i{
+    color: #007bff;
+    font-size: 50px;
+}
+/* body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f6fa;
+  padding: 50px;
+} */
+
+.contact-section {
+  display: flex;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.contact-form, .contact-info {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-form h2 {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-bottom: 15px;
+}
+
+.form-group input, .form-group textarea {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  margin-top: 5px;
+  resize: vertical;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+.send-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.3s;
+}
+
+.send-btn:hover {
+  background-color: #0056b3;
+}
+
+.contact-info h3 {
+  margin-bottom: 20px;
+}
+
+.info-item {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  align-items: flex-start;
+}
+
+.info-item i {
+  font-size: 24px;
+  color: #007bff;
+  flex-shrink: 0;
+}
+
+.info-item p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.info-item a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.info-item span {
+  color: #555;
+  font-size: 14px;
+}
+.send-btn a{
+  text-decoration: none;
+  color: white;
+}

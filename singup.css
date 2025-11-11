@@ -1,0 +1,103 @@
+/* signup.css */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff; /* white background */
+  font-family: 'Poppins', sans-serif;
+}
+
+section {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 350px;
+  border: 1px solid #e0e0e0;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #007a80;
+  font-size: 24px;
+}
+
+/* Align labels to the left */
+label {
+  display: block;
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #00a0aa;
+  box-shadow: 0 0 5px rgba(0,160,170,0.3);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #00a0aa;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #007a80;
+}
+
+
+
+.login-btn {
+  display: inline-block;
+  background-color: #00a0aa;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.login-btn:hover {
+  background-color: #007a80;
+}
+
+button a {
+  color: white;
+  text-decoration: none;
+}
+.login-link {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #007a80;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
